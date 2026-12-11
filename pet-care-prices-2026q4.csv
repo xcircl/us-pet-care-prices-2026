@@ -1,0 +1,55 @@
+metro_area,metro_slug,service,service_slug,unit,sample_size_businesses,p25_usd,median_usd,p75_usd,verified_date
+"Atlanta, GA",atlanta-ga,Dog boarding,dog-boarding,per_night,47,45.00,50.00,58.75,2026-11-06
+"Atlanta, GA",atlanta-ga,Dog daycare,dog-daycare,full_day,53,30.00,33.00,39.00,2026-11-06
+"Atlanta, GA",atlanta-ga,Dog grooming,dog-grooming,per_visit,35,70.00,75.00,84.50,2026-11-06
+"Austin, TX",austin-tx,Dog boarding,dog-boarding,per_night,63,49.50,55.00,63.50,2026-11-06
+"Austin, TX",austin-tx,Dog daycare,dog-daycare,full_day,62,30.50,35.00,39.75,2026-11-06
+"Austin, TX",austin-tx,Dog grooming,dog-grooming,per_visit,33,70.00,75.00,90.00,2026-11-06
+"Austin, TX",austin-tx,Cat boarding,cat-boarding,per_night,17,32.00,37.00,45.00,2026-11-06
+"Charlotte, NC",charlotte-nc,Dog boarding,dog-boarding,per_night,30,45.12,54.50,58.75,2026-11-06
+"Charlotte, NC",charlotte-nc,Dog daycare,dog-daycare,full_day,25,30.00,36.00,40.00,2026-11-06
+"Charlotte, NC",charlotte-nc,Dog grooming,dog-grooming,per_visit,15,67.00,75.00,75.00,2026-11-06
+"Chicago, IL",chicago-il,Dog boarding,dog-boarding,per_night,58,54.25,67.00,80.00,2026-11-06
+"Chicago, IL",chicago-il,Dog daycare,dog-daycare,full_day,67,37.00,41.00,50.00,2026-11-06
+"Chicago, IL",chicago-il,Dog grooming,dog-grooming,per_visit,34,67.73,75.00,85.00,2026-11-06
+"Dallas-Fort Worth, TX",dallas-fort-worth-tx,Dog boarding,dog-boarding,per_night,111,44.25,50.00,60.00,2026-11-06
+"Dallas-Fort Worth, TX",dallas-fort-worth-tx,Dog daycare,dog-daycare,full_day,111,27.98,32.00,35.50,2026-11-06
+"Dallas-Fort Worth, TX",dallas-fort-worth-tx,Dog grooming,dog-grooming,per_visit,62,65.00,70.00,75.00,2026-11-06
+"Dallas-Fort Worth, TX",dallas-fort-worth-tx,Cat boarding,cat-boarding,per_night,28,24.75,30.00,36.50,2026-11-06
+"Denver, CO",denver-co,Dog boarding,dog-boarding,per_night,65,51.00,61.00,65.00,2026-11-06
+"Denver, CO",denver-co,Dog daycare,dog-daycare,full_day,69,34.00,42.00,45.00,2026-11-06
+"Denver, CO",denver-co,Dog grooming,dog-grooming,per_visit,40,68.75,75.00,86.00,2026-11-06
+"Denver, CO",denver-co,Cat boarding,cat-boarding,per_night,15,27.50,35.00,39.00,2026-11-06
+"Houston, TX",houston-tx,Dog boarding,dog-boarding,per_night,91,37.50,45.00,55.00,2026-11-06
+"Houston, TX",houston-tx,Dog daycare,dog-daycare,full_day,97,28.00,32.00,37.00,2026-11-06
+"Houston, TX",houston-tx,Dog grooming,dog-grooming,per_visit,56,65.00,70.00,75.00,2026-11-06
+"Houston, TX",houston-tx,Cat boarding,cat-boarding,per_night,31,25.00,30.00,31.25,2026-11-06
+"Las Vegas, NV",las-vegas-nv,Dog boarding,dog-boarding,per_night,28,45.00,55.50,66.24,2026-11-06
+"Las Vegas, NV",las-vegas-nv,Dog daycare,dog-daycare,full_day,27,30.00,36.00,40.00,2026-11-06
+"Las Vegas, NV",las-vegas-nv,Dog grooming,dog-grooming,per_visit,27,60.00,65.00,72.50,2026-11-06
+"Los Angeles, CA",los-angeles-ca,Dog boarding,dog-boarding,per_night,85,61.00,72.00,80.00,2026-11-06
+"Los Angeles, CA",los-angeles-ca,Dog daycare,dog-daycare,full_day,90,40.00,46.40,55.00,2026-11-06
+"Los Angeles, CA",los-angeles-ca,Dog grooming,dog-grooming,per_visit,92,65.00,76.00,90.00,2026-11-06
+"Los Angeles, CA",los-angeles-ca,Cat boarding,cat-boarding,per_night,25,35.00,40.00,50.00,2026-11-06
+"Miami, FL",miami-fl,Dog boarding,dog-boarding,per_night,43,41.00,50.00,63.50,2026-11-06
+"Miami, FL",miami-fl,Dog daycare,dog-daycare,full_day,40,30.00,38.25,45.00,2026-11-06
+"Miami, FL",miami-fl,Dog grooming,dog-grooming,per_visit,35,70.00,75.00,82.50,2026-11-06
+"New York, NY",new-york-ny,Dog boarding,dog-boarding,per_night,118,68.50,80.00,95.00,2026-11-06
+"New York, NY",new-york-ny,Dog daycare,dog-daycare,full_day,144,44.00,50.00,58.00,2026-11-06
+"New York, NY",new-york-ny,Dog grooming,dog-grooming,per_visit,110,80.00,90.00,100.00,2026-11-06
+"New York, NY",new-york-ny,Cat boarding,cat-boarding,per_night,22,30.75,40.00,49.50,2026-11-06
+"Phoenix, AZ",phoenix-az,Dog boarding,dog-boarding,per_night,53,49.00,54.00,65.00,2026-11-06
+"Phoenix, AZ",phoenix-az,Dog daycare,dog-daycare,full_day,55,30.00,38.00,42.00,2026-11-06
+"Phoenix, AZ",phoenix-az,Dog grooming,dog-grooming,per_visit,49,65.00,70.00,75.00,2026-11-06
+"Phoenix, AZ",phoenix-az,Cat boarding,cat-boarding,per_night,16,30.00,35.00,37.25,2026-11-06
+"San Antonio, TX",san-antonio-tx,Dog boarding,dog-boarding,per_night,31,41.50,50.00,57.50,2026-11-06
+"San Antonio, TX",san-antonio-tx,Dog daycare,dog-daycare,full_day,24,25.00,31.98,35.25,2026-11-06
+"San Antonio, TX",san-antonio-tx,Dog grooming,dog-grooming,per_visit,21,60.00,65.00,75.00,2026-11-06
+"Seattle, WA",seattle-wa,Dog boarding,dog-boarding,per_night,78,55.00,70.00,79.50,2026-11-06
+"Seattle, WA",seattle-wa,Dog daycare,dog-daycare,full_day,71,40.00,50.00,56.83,2026-11-06
+"Seattle, WA",seattle-wa,Dog grooming,dog-grooming,per_visit,38,80.00,94.50,100.00,2026-11-06
+"Seattle, WA",seattle-wa,Cat boarding,cat-boarding,per_night,23,29.00,38.00,40.00,2026-11-06
+"Tampa, FL",tampa-fl,Dog boarding,dog-boarding,per_night,55,38.00,45.00,56.50,2026-11-06
+"Tampa, FL",tampa-fl,Dog daycare,dog-daycare,full_day,56,27.75,34.00,38.00,2026-11-06
+"Tampa, FL",tampa-fl,Dog grooming,dog-grooming,per_visit,34,60.00,65.00,75.00,2026-11-06
+"Tampa, FL",tampa-fl,Cat boarding,cat-boarding,per_night,20,20.00,30.00,32.50,2026-11-06
